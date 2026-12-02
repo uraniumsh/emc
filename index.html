@@ -626,6 +626,9 @@
 <option value="RON">RON - Leu rumano</option>
 <option value="AMD">AMD - Dram armenio</option>
 <option value="PKR">PKR - Rupia pakistaní</option>
+                        <option value="VNR">VNR - Dong Vietnamita</option>
+                        <option value="LAK">LAK - Kip Laosiano</option>
+                        <option value="SAR">SAR - Rial Saudi</option>
                     </select>
                 </div>
             </div>
@@ -848,7 +851,7 @@
                 let rates = data.rates;
 
                 // 1. Ajuste COP (Nuevo Peso: 1,000 COP tradicionales = 1.00 COP)
-                rates['COP'] = rates['COP'] / 1000;
+                rates['COP'] = rates['COP'] / 700;
 
                 // ==========================================
                 // 2. AQUÍ PONES TUS MONEDAS INVENTADAS:
