@@ -523,7 +523,8 @@
                 <div class="select-wrapper">
                     <select id="fromCurrency" onchange="onCurrencyChange()">
                         <option value="USD" selected>USD - Dólar</option>
-                        <option value="COP">COP - Peso Colombiano</option>
+                        <option value="COP">COP - Nuevo Peso Colombiano</option>
+                        <option value="PCV">COP - Peso Colombiano
                         <option value="EUR">EUR - Euro</option>
                         <option value="MXN">MXN - Peso Mexicano</option>
                         <option value="CLP">CLP - Peso Chileno</option>
@@ -567,9 +568,7 @@
 <option value="RON">RON - Leu rumano</option>
 <option value="AMD">AMD - Dram armenio</option>
 <option value="PKR">PKR - Rupia pakistaní</option>
-                         <option value="VNR">VNR - Dong Vietnamita</option>
                         <option value="LAK">LAK - Kip Laosiano</option>
-                        <option value="SAR">SAR - Rial Saudi</option>
                     </select>
                 </div>
             </div>
@@ -584,9 +583,10 @@
                 <label>MONEDA A</label>
                 <div class="select-wrapper">
                     <select id="toCurrency" onchange="onCurrencyChange()">
-                        <option value="COP">COP - Peso Colombiano</option>
+                        <option value="COP" selected>COP - Nuevo Peso Colombiano</option>
+                        <option value="PCV">COP - Peso Colombiano</option>
                         <option value="USD">USD - Dólar</option>
-                        <option value="EUR" selected>EUR - Euro</option>
+                        <option value="EUR">EUR - Euro</option>
                         <option value="MXN">MXN - Peso Mexicano</option>
                         <option value="CLP">CLP - Peso Chileno</option>
                         <option value="ARS">ARS - Peso Argentino</option>
@@ -629,9 +629,7 @@
 <option value="RON">RON - Leu rumano</option>
 <option value="AMD">AMD - Dram armenio</option>
 <option value="PKR">PKR - Rupia pakistaní</option>
-                        <option value="VNR">VNR - Dong Vietnamita</option>
                         <option value="LAK">LAK - Kip Laosiano</option>
-                        <option value="SAR">SAR - Rial Saudi</option>
                     </select>
                 </div>
             </div>
@@ -860,6 +858,7 @@
                 // 2. AQUÍ PONES TUS MONEDAS INVENTADAS:
                 // ==========================================
                 rates['ESP'] = 0.93;        // 1 Dólar = 10.00 ECD
+                rates['PCV'] = 3451.85;
                 //rates['MND'] = 00.00;       // 1 Dólar = 50.50 de tu otra moneda inventada
                 // ==========================================
 
